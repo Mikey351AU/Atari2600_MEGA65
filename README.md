@@ -7,7 +7,15 @@ port by Sorgelig and others) to the MEGA65, built on the
 [MiSTer2MEGA65](https://github.com/sy2002/MiSTer2MEGA65) framework (by sy2002 and MJoergen).
 The original framework README is in `M2M-README.md`.
 
-Status: **V0.1. Builds for the MEGA65 R6 and R3/R3A with Vivado 2022.2 (timing met).**
+Status: **V1.0. Builds for the MEGA65 R6 and R3/R3A with Vivado 2022.2** (2026-12-04, timing
+met: WNS +0.339 ns R6, +0.173 ns R3; no critical warnings).
+
+**V1.0** = V0.1 (tested on the R6, see below) plus a fix in the QNICE FAT32 library for the file
+browser error "SD Card: Unknown error while trying to browse. Error code: 2704" on folders whose
+directory fills its last cluster (same fix as Atari7800_MEGA65 V0.3, where it is confirmed on the
+R6; reported upstream as sy2002/QNICE-FPGA#204). The fixed library is part of this repository:
+`M2M/rom/fat32_library.asm`, included by `M2M/rom/main.asm` instead of the copy in the
+`M2M/QNICE` submodule. **V1.0 itself has not been tested on hardware yet.**
 
 **Works on a MEGA65 R6** (HDMI): the core starts, the options menu opens, cartridges load from
 the SD card and games play. The picture stays visible while the menu is open (the game keeps

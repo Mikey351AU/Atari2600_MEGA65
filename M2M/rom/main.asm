@@ -33,7 +33,7 @@
 #include "../../M2M/QNICE/monitor/vga_library.asm"
 #include "../../M2M/QNICE/monitor/math_library.asm"
 #include "../../M2M/QNICE/monitor/sd_library.asm"
-#include "../../M2M/QNICE/monitor/fat32_library.asm"
+#include "fat32_library.asm"
 
 QMON$LAST_ADDR  HALT
 

@@ -5,7 +5,7 @@
 param(
    [Parameter(Mandatory = $true)][ValidateSet("R3", "R4", "R5", "R6")][string]$Board,
    [string]$Vivado  = "C:\Xilinx\Vivado\2022.2\bin\vivado.bat",
-   [string]$Version = "V0.1",
+   [string]$Version = "V1.0",
    [int]   $Jobs    = [Math]::Max(1, [Environment]::ProcessorCount - 1),
    # bit2core from github.com/MEGA65/mega65-tools (copy in build\m65_bit2core): writes the current core
    # header (board model, size, CRC32) that the MEGA65 flash menu needs. Path as seen from WSL.
